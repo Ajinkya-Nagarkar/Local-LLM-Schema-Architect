@@ -40,7 +40,7 @@ By running models like **Llama3** and **Gemma2** locally, this tool allows datab
 
 ## 📸 Application Demo
 
-![App Screenshot](images/demo.jpg)
+![App Screenshot](Images/demo.jpg)
 
 > *Above: The dual-column interface comparing Llama3 (left) and Gemma2 (right) generating a university database schema.*
 
@@ -76,7 +76,7 @@ The Prompt:
 
 > Design a database for a small college including 15 entities covering academic structures (Departments, Courses) and campus life (Dorms, Events).
 
-![ER Diagram Result](images/college_erd.jpg)
+![ER Diagram Result](Images/college_erd.jpg)
 
 The Result: The system successfully generated a schema with correct cardinalities (M:N relationships for Student Enrollments) and valid foreign key constraints.
 
